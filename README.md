@@ -1,3 +1,3 @@
 # Performance review art
 
-Three animated drawings of a team of analysts: they walk in, read their files, and leave. Drawing files only.
+Eight paintings of a team of analysts: an office, they walk in, read their files, stare, and leave. Picture files only.
